@@ -279,6 +279,23 @@ but also fit parameters and coefficients of any other curves.
 
 -
 
+## Share all presented data
+
+![Zenodo](./images/zenodo.svg) <!-- .element width="1000px" class="fragment" -->
+
+Notes:
+But where should we put this?
+We want somewhere that gives a guarantee of stability,
+and can provide a persistent identifier such as a DOI.
+In principle,
+ancillary material in papers or arXiv submissions could be used for this,
+but this is limited and can be awkward to access.
+Instead,
+we promote data to a first-class output,
+and use Zenodo for this purpose.
+
+-
+
 ## Croucher’s law
 
 *“I am an idiot and I will make mistakes”*
@@ -323,6 +340,26 @@ using only the documentation present,
 with no additional guidance from the author,
 who then verifies that the results produced
 match those that will be in the corresponding paper.
+
+-
+
+## Share workflows
+
+![Zenodo](./images/zenodo.svg) <!-- .element width="1000px" class="fragment" -->
+
+Notes:
+Being able to reproduce your own work is essential to doing valid science.
+But sharing the workflow openly is the only way
+to truly enable others to understand what it is that you have done,
+which as we discussed at the top,
+is the purpose of publishing scientific work.
+Sharing a GitHub or Codeberg link is not sufficient here;
+these services are designed for active collaboration,
+making no guarantees of long-term availability
+and providing no persistent identifier.
+Instead,
+similarly to data,
+we use Zenodo for this.
 
 -
 
